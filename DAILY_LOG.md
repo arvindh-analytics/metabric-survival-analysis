@@ -7,7 +7,6 @@
 - ER status curves: ER-negative drops faster in the first years, then the curves cross at around 170 months. Log-rank p = 0.0346.
 - Did curves and log-rank tests for 15 variables. All were below 0.05, and most were below 0.0001. ER status was the weakest (0.0346), then radiotherapy (0.0065) and chemotherapy (0.0018).
 - Learned that a p-value shows the groups differ, not why. Also that running 15 tests means a few results can come out small by luck, so ER and radiotherapy are not clear after correction (0.05 / 15).
-- Mistake: df_model had 1980 rows but time and event had 1979, so the groups were not lining up. The fix was to use df_final in every line. From now on I check the shape line after Run All.
 - Wrote the first version of the README (cleaning and Kaplan-Meier part) and uploaded the plots.
 - Next: split into train and test, encode the text columns, scale the numbers, then the Cox model.
 ## 16 Dec 2026 (Day 2)
